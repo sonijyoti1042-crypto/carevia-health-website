@@ -703,16 +703,16 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   background-image: url("./assets/images/mumbai.jpg");
 }
 .destinations-section .bangalore-image {
-  background-image: url(/assets/images/bengaluru.jpg);
+  background-image: url("/assets/images/bengaluru.jpg");
 }
 .destinations-section .chennai-image {
-  background-image: url(/assets/images/chennai.jpg);
+  background-image: url("/assets/images/chennai.jpg");
 }
 .destinations-section .hyderabad-image {
-  background-image: url(/assets/images/hydrabad.jpg);
+  background-image: url("/assets/images/hydrabad.jpg");
 }
 .destinations-section .kolkata-image {
-  background-image: url(./assets/images/kolkata.jpg);
+  background-image: url("./assets/images/kolkata.jpg");
 }
 .destinations-section .city-code,
 .destinations-section .city-rating {
