@@ -3176,7 +3176,46 @@ body { color: var(--brand-ink); background: #fff; }
   }
 }
 
+@media (max-width: 767px) {
+  .hero-section {
+    padding: 35px 16px;
+    min-height: auto;
+    overflow: hidden;
+  }
 
+  .hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    width: 100%;
+  }
+
+  .hero-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .ai-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 300px;
+  }
+
+  .hero-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .stat-card {
+    min-width: 0;
+    padding: 12px 8px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
 /* Carevia Health calm teal theme */
 :root {
   --brand-primary: #0f766e;
