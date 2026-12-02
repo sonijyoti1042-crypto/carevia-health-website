@@ -503,13 +503,133 @@ button:focus-visible, a:focus-visible, input:focus-visible {
     padding: 10px;
   }
 }
+/* Hero Mobile Responsive Fix */
 @media (max-width: 767px) {
+  .hero-section {
+    min-height: auto;
+    margin: 12px 12px;
+    padding: 38px 18px;
+    border-radius: 16px;
+    align-items: flex-start;
+  }
+  .hero-section .hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+  .hero-section .hero-content {
+    width: 100%;
+    min-width: 0;
+  }
+  .hero-section .hero-badge {
+    font-size: 11px;
+    padding: 8px 11px;
+    line-height: 1.5;
+  }
+  .hero-section h1 {
+    font-size: clamp(32px, 8vw, 42px);
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+    margin: 20px 0 15px;
+  }
+  .hero-section .hero-description {
+    width: 100%;
+    max-width: 100%;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+  }
+  .hero-section .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
   .hero-section .stat-card {
-    min-height: 65px;
-    padding: 12px 15px;
+    min-width: 0;
+    min-height: 76px;
+    padding: 12px 8px;
+    border-radius: 10px;
+  }
+  .hero-section .stat-card strong {
+    font-size: 20px;
+  }
+  .hero-section .stat-card span {
+    font-size: 10px;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+  }
+  .hero-section .hero-buttons {
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    margin-top: 22px;
   }
   .hero-section .hero-buttons a {
-    min-height: 48px;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 46px;
+    padding: 11px 10px;
+    font-size: 12px;
+    text-align: center;
+  }
+  .ai-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 320px;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 0;
+  }
+  .ai-card .ai-header {
+    padding-bottom: 16px;
+  }
+  .ai-card .ai-header h2 {
+    font-size: 15px;
+  }
+  .ai-card .ai-conversation {
+    gap: 10px;
+    margin-top: 20px;
+  }
+  .ai-card .ai-message {
+    min-width: 0;
+    padding: 14px;
+    font-size: 13px;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+  }
+  .ai-card .ai-form {
+    padding-top: 25px;
+  }
+}
+/* Small Mobile */
+@media (max-width: 380px) {
+  .hero-section {
+    padding: 32px 14px;
+  }
+  .hero-section .hero-stats {
+    gap: 6px;
+  }
+  .hero-section .stat-card {
+    padding: 10px 6px;
+  }
+  .hero-section .stat-card span {
+    font-size: 9px;
+  }
+  .hero-section .hero-buttons {
+    flex-direction: column;
+  }
+  .hero-section .hero-buttons a {
+    width: 100%;
+    flex: auto;
+    font-size: 13px;
+  }
+  .ai-card {
+    padding: 16px;
   }
 }
 .trust-section {
@@ -2790,6 +2910,40 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 @media (max-width: 360px) {
   .site-footer .directory-panel {
     grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 767px) {
+  .hero-section {
+    padding: 35px 16px;
+    min-height: auto;
+    overflow: hidden;
+  }
+  .hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    width: 100%;
+  }
+  .hero-content {
+    width: 100%;
+    min-width: 0;
+  }
+  .ai-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 300px;
+  }
+  .hero-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .stat-card {
+    min-width: 0;
+    padding: 12px 8px;
+  }
+  .hero-buttons {
+    flex-wrap: wrap;
+    gap: 10px;
   }
 }
 /* Carevia Health calm teal theme */
