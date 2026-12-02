@@ -124,7 +124,6 @@ if (faqSection) {
   });
 }
 
-
 // Footer directory tabs
 const directoryTabs = document.querySelectorAll(".directory-tab");
 const directoryPanels = document.querySelectorAll(".directory-panel");

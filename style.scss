@@ -1,3 +1,4 @@
+// variables
 $primary-color: #259186;
 $accent-color: #16F8E1;
 $text-color: #ffffff;
@@ -14,7 +15,7 @@ body {
   color: #204541;
 }
 
-// Kairacure's calm, clinical teal theme. Kept at the end so these design
+// carevia-health's calm, clinical teal theme. Kept at the end so these design
 // tokens can refresh the existing page without changing its layout.
 :root {
   --brand-primary: #0f766e;
@@ -60,9 +61,9 @@ body { color: var(--brand-ink); background: #fff; }
 .footer-contact-btn, .footer-view-all { background: var(--brand-primary); }
 .footer-main { background: #12343b; }
 .footer-bottom { border-color: rgba(255,255,255,.12); }
-button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #62c7ae; outline-offset: 3px; }
+ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #62c7ae; outline-offset: 3px; }
 
-// HEADER
+// Header
 .site-header {
   position: relative;
   z-index: 10;
@@ -74,14 +75,13 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
     gap: 18px;
   }
 
-  
-.brand-logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #16333b;
-  text-decoration: none;
-  white-space: nowrap;
+ .brand-logo {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   color: #16333b;
+   text-decoration: none;
+   white-space: nowrap;
 
   .brand-icon {
     display: grid;
@@ -109,9 +109,9 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
     letter-spacing: -0.3px;
   }
 
-strong span {
-  color: #0F766E;
-}
+  strong span {
+    color: #0F766E;
+  }
 
   small {
     display: block;
@@ -122,17 +122,17 @@ strong span {
 }
 
 
-  .nav-link {
-    color: #294E4A;
-    font-size: 14px;
-    font-weight: 600;
-    white-space: nowrap;
+.nav-link {
+  color: #294E4A;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
 
-    &:hover,
+  &:hover,
     &.active {
       color: $primary-color;
     }
-  }
+}
 
   .header-actions {
     display: flex;
@@ -167,7 +167,7 @@ strong span {
   }
 }
 
-// HERO
+// Hero section --
 .hero-section {
   position: relative;
   isolation: isolate;
@@ -318,8 +318,7 @@ strong span {
 }
 }
 
-
-// AI ASSISTANT
+// AI assistant
 
 .ai-card {
   display: flex;
@@ -430,7 +429,7 @@ strong span {
   }
 }
 
-// TABLET
+// Tablet
 @media (max-width: 1199px) {
   .site-header {
     .header-actions {
@@ -455,7 +454,7 @@ strong span {
   }
 }
 
-// MOBILE
+// Mobile
 @media (max-width: 767px) {
   .hero-section {
     .stat-card {
@@ -471,7 +470,7 @@ strong span {
   }
 }
 
-// TRUST SECTION
+// Trust section
 .trust-section {
   padding: 65px 0;
   background: #F6FFFE;
@@ -553,7 +552,7 @@ strong span {
     }
   }
 
-  // Tablet
+  //tablet
   @media (max-width: 991px) {
     .trust-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -579,8 +578,7 @@ strong span {
   }
 }
 
-// DESTINATIONS
-
+// Destination
 .destinations-section {
   padding: 65px 0;
   overflow: hidden;
@@ -692,26 +690,21 @@ strong span {
   }
 
   // Replace these sample gradients with real local photos.
-  .delhi-image {
+.delhi-image {
     background-image: url("./assets/images/delhi.jpg");
-  }
-
-  .mumbai-image {
+}
+.mumbai-image {
     background-image: url("./assets/images/mumbai.jpg");
-  }
-
+}
 .bangalore-image {
     background-image: url("./assets/images/bengaluru.jpg");
 }
-
 .chennai-image {
     background-image: url("./assets/images/chennai.jpg");
 }
-
 .hyderabad-image {
     background-image: url("./assets/images/hydrabad.jpg");
 }
-
 .kolkata-image {
     background-image: url("./assets/images/kolkata.jpg");
 }
@@ -829,7 +822,6 @@ strong span {
   }
 }
 }
-
 
 .reputed-hospitals {
   margin: 45px auto;
@@ -1372,10 +1364,7 @@ strong span {
   }
 }
 
-
-// ================================
-// TOP HOSPITALS SECTION
-// ================================
+// Top hospitals section
 
 .top-hospitals-section {
   padding: 60px 20px;
@@ -1839,9 +1828,7 @@ strong span {
   }
 }
 
-
 // Plan Your Medical Journey
-
 .medical-journey-section {
   padding: 65px 20px;
   background: #F7FCFC;
@@ -2206,7 +2193,6 @@ strong span {
 }
 
 // Carevia Health FAQ Section
-
 .faq-section {
   padding: 80px 20px;
   color: #254B47;
@@ -2666,7 +2652,6 @@ strong span {
 }
 
 // Unique Carevia Health Footer
-
 .site-footer {
   --footer-navy: #103531;
   --footer-navy-light: #194843;
@@ -3109,7 +3094,6 @@ strong span {
 
 
 /* Carevia Health calm teal theme */
-
 :root {
   --brand-primary: #0f766e;
   --brand-primary-dark: #115e59;
@@ -3119,6 +3103,7 @@ strong span {
   --brand-mint: #e5f3ef;
   --brand-border: #d8e6e2;
 }
+
 body { color: var(--brand-ink); background: #fff; }
 .site-header { box-shadow: 0 3px 18px rgba(22, 51, 59, .08); }
 .site-header .brand-logo { color: var(--brand-ink); }
