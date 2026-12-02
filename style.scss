@@ -1365,7 +1365,6 @@ body { color: var(--brand-ink); background: #fff; }
 }
 
 // Top hospitals section
-
 .top-hospitals-section {
   padding: 60px 20px;
   background: #F8FFFE;
@@ -1707,10 +1706,95 @@ body { color: var(--brand-ink); background: #fff; }
   font-size: 13px;
 }
 
-// ================================
-// RESPONSIVE DESIGN
-// ================================
+// appointment-section-form
+.appointment-section {
+  background: #f4f8fb;
+  padding: 70px 20px;
 
+  .appointment-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(20, 50, 80, 0.08);
+  }
+
+  .appointment-heading {
+    text-align: center;
+    margin-bottom: 35px;
+
+    span {
+      color: #3b7772;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      color: #203b50;
+      margin: 12px 0;
+      font-weight: 700;
+    }
+
+    p {
+      color: #6b7c8c;
+    }
+  }
+
+  h3 {
+    color: #348E85;
+    font-size: 21px;
+    margin-bottom: 22px;
+  }
+
+  .form-control,
+  .form-select {
+    padding: 12px;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+  }
+
+  .form-control:focus,
+  .form-select:focus {
+    border-color: #348E85;
+    box-shadow: 0 0 0 3px rgba(37, 59, 145, 0.1);
+  }
+
+  .appointment-submit-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #3e8d87;
+    color: #ffffff;
+    font-weight: 600;
+    transition: 0.3s;
+
+    &:hover {
+      background: #37c2b4;
+      transform: translateY(-2px);
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .appointment-section {
+    padding: 35px 12px;
+
+    .appointment-container {
+      padding: 25px 18px;
+    }
+
+    .appointment-heading h1 {
+      font-size: 28px;
+    }
+  }
+}
+
+
+// RESPONSIVE DESIGN
 // Small laptops and tablets
 @media (max-width: 1100px) {
   .hospital-filters {
